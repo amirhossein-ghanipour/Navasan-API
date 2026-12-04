@@ -2,96 +2,96 @@
   "xau": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 1120466940,
-    "date": 1796392819
+    "value": 1123033790,
+    "date": 1796400023
   },
   "usd_xau": {
     "change_val": 0,
     "change_pct": 0,
-    "value": "3707.7",
-    "date": 1796392819
+    "value": "3733.49",
+    "date": 1796400023
   },
   "bub_sekkeh": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 5286240,
-    "date": 1796392819
+    "value": 4682170,
+    "date": 1796400023
   },
   "bub_bahar": {
     "change_val": 0,
     "change_pct": 0,
-    "value": -2683760,
-    "date": 1796392819
+    "value": -3287830,
+    "date": 1796400023
   },
   "bub_nim": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 9144330,
-    "date": 1796392819
+    "value": 8842330,
+    "date": 1796400023
   },
   "bub_rob": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 11057160,
-    "date": 1796392819
+    "value": 10906170,
+    "date": 1796400023
   },
   "bub_18ayar": {
     "change_val": 0,
     "change_pct": 0,
-    "value": -620090,
-    "date": 1796392819
+    "value": -767390,
+    "date": 1796400023
   },
   "bub_gerami": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 5548540,
-    "date": 1796392819
+    "value": 5474260,
+    "date": 1796400023
   },
   "sekkeh": {
     "change_val": 0,
     "change_pct": 0,
     "value": 269000000,
-    "date": 1796392819
+    "date": 1796400023
   },
   "bahar": {
     "change_val": 0,
     "change_pct": 0,
     "value": 261000000,
-    "date": 1796392819
+    "date": 1796400023
   },
   "nim": {
     "change_val": 0,
     "change_pct": 0,
     "value": 141000000,
-    "date": 1796392819
+    "date": 1796400023
   },
   "rob": {
     "change_val": 0,
     "change_pct": 0,
     "value": 77000000,
-    "date": 1796392819
+    "date": 1796400023
   },
   "18ayar": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 26397800,
-    "date": 1796392819
+    "value": 26312390,
+    "date": 1796400023
   },
   "abshodeh": {
     "change_val": 0,
     "change_pct": 0,
-    "value": 114350000,
-    "date": 1796392819
+    "value": 113980000,
+    "date": 1796400023
   },
   "gerami": {
     "change_val": 0,
     "change_pct": 0,
     "value": 38000000,
-    "date": 1796392819
+    "date": 1796400023
   },
   "bub_abshodeh": {
     "change_val": 0,
     "change_pct": 0,
-    "date": 1796392819
+    "date": 1796400023
   }
 }
