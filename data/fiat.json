@@ -1,79 +1,79 @@
 {
   "usd": {
-    "value": 287200,
-    "date": 1798296844,
-    "change_val": -200,
-    "change_pct": -0.07
+    "value": 287400,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "afn": {
     "value": 4275,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "all": {
     "value": 3430,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "amd": {
     "value": 805,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "ang": {
-    "value": 160450,
-    "date": 1798296844,
-    "change_val": -110,
-    "change_pct": -0.07
+    "value": 160560,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "aoa": {
-    "value": 312.82,
-    "date": 1798296844,
-    "change_val": -0.22,
-    "change_pct": -0.07
+    "value": 313.04,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ars": {
-    "value": 176.31,
-    "date": 1798296844,
-    "change_val": -0.13,
-    "change_pct": -0.07
+    "value": 176.44,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "aud": {
-    "value": 186940,
-    "date": 1798296844,
-    "change_val": -130,
-    "change_pct": -0.07
+    "value": 187070,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "awg": {
-    "value": 160350,
-    "date": 1798296844,
-    "change_val": -110,
-    "change_pct": -0.07
+    "value": 160460,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "azn": {
-    "value": 168930,
-    "date": 1798296844,
-    "change_val": -120,
-    "change_pct": -0.07
+    "value": 169050,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bam": {
-    "value": 156990,
-    "date": 1798296844,
-    "change_val": -110,
-    "change_pct": -0.07
+    "value": 157100,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bbd": {
-    "value": 143600,
-    "date": 1798296844,
-    "change_val": -100,
-    "change_pct": -0.07
+    "value": 143700,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bdt": {
     "value": 2300,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
@@ -84,70 +84,70 @@
     "change_pct": 0
   },
   "bhd": {
-    "value": 763830,
-    "date": 1798296844,
-    "change_val": -530,
-    "change_pct": -0.07
+    "value": 764360,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bif": {
-    "value": 95.23,
-    "date": 1798296844,
-    "change_val": -0.07,
-    "change_pct": -0.07
+    "value": 95.3,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bmd": {
-    "value": 287200,
-    "date": 1798296844,
-    "change_val": -200,
-    "change_pct": -0.07
+    "value": 287400,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bnd": {
-    "value": 220970,
-    "date": 1798296844,
-    "change_val": -160,
-    "change_pct": -0.07
+    "value": 221130,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bob": {
-    "value": 24600,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.04
+    "value": 24610,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "brl": {
-    "value": 50800,
-    "date": 1798296844,
-    "change_val": -40,
-    "change_pct": -0.08
+    "value": 50840,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bsd": {
-    "value": 284810,
-    "date": 1798296844,
-    "change_val": -200,
-    "change_pct": -0.07
+    "value": 285010,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "btc": {
-    "value": 14148480220,
-    "date": 1798296844,
-    "change_val": -9852700,
-    "change_pct": -0.07
+    "value": 14158332920,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "btn": {
-    "value": 3095,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.16
+    "value": 3100,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "bwp": {
-    "value": 20210,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.05
+    "value": 20220,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "byn": {
-    "value": 95450,
-    "date": 1798296844,
-    "change_val": -60,
-    "change_pct": -0.06
+    "value": 95510,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "byr": {
     "value": 14.58,
@@ -156,28 +156,28 @@
     "change_pct": 0
   },
   "bzd": {
-    "value": 143600,
-    "date": 1798296844,
-    "change_val": -100,
-    "change_pct": -0.07
+    "value": 143700,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "cad": {
-    "value": 200060,
-    "date": 1798296844,
-    "change_val": -140,
-    "change_pct": -0.07
+    "value": 200200,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "cdf": {
-    "value": 125.7,
-    "date": 1798296844,
-    "change_val": -0.08,
-    "change_pct": -0.06
+    "value": 125.78,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "chf": {
-    "value": 332110,
-    "date": 1798296844,
-    "change_val": -230,
-    "change_pct": -0.07
+    "value": 332340,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "clf": {
     "value": 10902160,
@@ -186,32 +186,32 @@
     "change_pct": 0
   },
   "clp": {
-    "value": 282.95,
-    "date": 1798296844,
-    "change_val": -0.2,
-    "change_pct": -0.07
+    "value": 283.15,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "cny": {
-    "value": 42950,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.07
+    "value": 42980,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "cnh": {
-    "value": 42890,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.07
+    "value": 42920,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "cop": {
-    "value": 84.26,
-    "date": 1798296844,
-    "change_val": -0.06,
-    "change_pct": -0.07
+    "value": 84.32,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "crc": {
     "value": 645,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
@@ -222,148 +222,148 @@
     "change_pct": 0
   },
   "cup": {
-    "value": 11970,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.08
+    "value": 11980,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "cve": {
     "value": 2785,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "czk": {
     "value": 12550,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "djf": {
-    "value": 1615,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.31
+    "value": 1620,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "dkk": {
-    "value": 41060,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.07
+    "value": 41090,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "dop": {
-    "value": 4690,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.11
+    "value": 4695,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "dzd": {
-    "value": 2045,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.24
+    "value": 2050,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "egp": {
     "value": 5330,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "ern": {
-    "value": 18920,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.05
+    "value": 18930,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "etb": {
-    "value": 1775,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.28
+    "value": 1780,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "eur": {
-    "value": 307050,
-    "date": 1798296844,
-    "change_val": -220,
-    "change_pct": -0.07
+    "value": 307270,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "fjd": {
-    "value": 123630,
-    "date": 1798296844,
-    "change_val": -80,
-    "change_pct": -0.06
+    "value": 123710,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "fkp": {
-    "value": 367020,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 367270,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gbp": {
-    "value": 367190,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 367440,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gel": {
-    "value": 111130,
-    "date": 1798296844,
-    "change_val": -80,
-    "change_pct": -0.07
+    "value": 111210,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ggp": {
-    "value": 367190,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 367440,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ghs": {
-    "value": 24080,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.08
+    "value": 24100,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gip": {
-    "value": 362730,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 362980,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gmd": {
-    "value": 3890,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.13
+    "value": 3895,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gnf": {
-    "value": 32.01,
-    "date": 1798296844,
-    "change_val": -0.02,
-    "change_pct": -0.06
+    "value": 32.03,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gtq": {
-    "value": 37510,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.08
+    "value": 37540,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "gyd": {
     "value": 1360,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "hkd": {
-    "value": 36620,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.05
+    "value": 36640,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "hnl": {
-    "value": 10690,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.09
+    "value": 10700,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "hrk": {
     "value": 40900,
@@ -373,165 +373,165 @@
   },
   "htg": {
     "value": 2190,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "huf": {
     "value": 840,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "idr": {
-    "value": 15.59,
-    "date": 1798296844,
-    "change_val": -0.01,
-    "change_pct": -0.06
+    "value": 15.6,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ils": {
-    "value": 86850,
-    "date": 1798296844,
-    "change_val": -60,
-    "change_pct": -0.07
+    "value": 86910,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "imp": {
-    "value": 367190,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 367440,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "inr": {
-    "value": 3095,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.16
+    "value": 3100,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "iqd": {
-    "value": 189.65,
-    "date": 1798296844,
-    "change_val": -0.14,
-    "change_pct": -0.07
+    "value": 189.79,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "irr": {
     "value": 0.14,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "isk": {
     "value": 2260,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "jep": {
-    "value": 367190,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 367440,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "jmd": {
     "value": 1820,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "jod": {
-    "value": 405080,
-    "date": 1798296844,
-    "change_val": -280,
-    "change_pct": -0.07
+    "value": 405360,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "jpy": {
     "value": 1775,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "kes": {
     "value": 2210,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "kgs": {
     "value": 3285,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "khr": {
-    "value": 70.4,
-    "date": 1798296844,
-    "change_val": -0.04,
-    "change_pct": -0.06
+    "value": 70.44,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "kmf": {
     "value": 625,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "kpw": {
     "value": 2210,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "krw": {
-    "value": 214.83,
-    "date": 1798296844,
-    "change_val": -0.15,
-    "change_pct": -0.07
+    "value": 214.98,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "kwd": {
-    "value": 922940,
-    "date": 1798296844,
-    "change_val": -640,
-    "change_pct": -0.07
+    "value": 923580,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "kyd": {
-    "value": 343050,
-    "date": 1798296844,
-    "change_val": -240,
-    "change_pct": -0.07
+    "value": 343290,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "kzt": {
     "value": 625,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "lak": {
-    "value": 12.78,
-    "date": 1798296844,
-    "change_val": -0.01,
-    "change_pct": -0.08
+    "value": 12.79,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "lbp": {
     "value": 3.2,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "lkr": {
-    "value": 860,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.58
+    "value": 865,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "lrd": {
-    "value": 1780,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.28
+    "value": 1785,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "lsl": {
-    "value": 16170,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.06
+    "value": 16180,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ltl": {
     "value": 96790,
@@ -546,256 +546,256 @@
     "change_pct": 0
   },
   "lyd": {
-    "value": 43920,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.07
+    "value": 43950,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mad": {
-    "value": 27840,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.07
+    "value": 27860,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mdl": {
-    "value": 15300,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.07
+    "value": 15310,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mga": {
-    "value": 62.1,
-    "date": 1798296844,
-    "change_val": -0.04,
-    "change_pct": -0.06
+    "value": 62.14,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mkd": {
     "value": 4985,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "mmk": {
-    "value": 136.77,
-    "date": 1798296844,
-    "change_val": -0.09,
-    "change_pct": -0.07
+    "value": 136.86,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mnt": {
-    "value": 79.27,
-    "date": 1798296844,
-    "change_val": -0.05,
-    "change_pct": -0.06
+    "value": 79.32,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mop": {
-    "value": 35550,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.08
+    "value": 35580,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mru": {
-    "value": 7020,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.14
+    "value": 7030,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mur": {
     "value": 6050,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "mvr": {
-    "value": 18600,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.05
+    "value": 18610,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mwk": {
-    "value": 165.67,
-    "date": 1798296844,
-    "change_val": -0.12,
-    "change_pct": -0.07
+    "value": 165.79,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mxn": {
-    "value": 14410,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.07
+    "value": 14420,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "myr": {
-    "value": 69020,
-    "date": 1798296844,
-    "change_val": -50,
-    "change_pct": -0.07
+    "value": 69070,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mzn": {
-    "value": 4505,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.11
+    "value": 4510,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "nad": {
-    "value": 16160,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.06
+    "value": 16170,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ngn": {
-    "value": 204.75,
-    "date": 1798296844,
-    "change_val": -0.14,
-    "change_pct": -0.07
+    "value": 204.89,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "nio": {
-    "value": 7840,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.13
+    "value": 7850,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "nok": {
-    "value": 28860,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.07
+    "value": 28880,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "npr": {
     "value": 1935,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "nzd": {
-    "value": 154660,
-    "date": 1798296844,
-    "change_val": -110,
-    "change_pct": -0.07
+    "value": 154770,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "omr": {
-    "value": 746940,
-    "date": 1798296844,
-    "change_val": -520,
-    "change_pct": -0.07
+    "value": 747460,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "pab": {
-    "value": 287200,
-    "date": 1798296844,
-    "change_val": -200,
-    "change_pct": -0.07
+    "value": 287400,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "pen": {
-    "value": 82310,
-    "date": 1798296844,
-    "change_val": -60,
-    "change_pct": -0.07
+    "value": 82370,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "pgk": {
-    "value": 63410,
-    "date": 1798296844,
-    "change_val": -40,
-    "change_pct": -0.06
+    "value": 63450,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "php": {
-    "value": 4475,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.11
+    "value": 4480,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "pkr": {
-    "value": 1035,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.48
+    "value": 1040,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "pln": {
-    "value": 69310,
-    "date": 1798296844,
-    "change_val": -50,
-    "change_pct": -0.07
+    "value": 69360,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "pyg": {
-    "value": 46.43,
-    "date": 1798296844,
-    "change_val": -0.03,
-    "change_pct": -0.06
+    "value": 46.46,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "qar": {
-    "value": 78900,
-    "date": 1798296844,
-    "change_val": -60,
-    "change_pct": -0.08
+    "value": 78960,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ron": {
-    "value": 57400,
-    "date": 1798296844,
-    "change_val": -40,
-    "change_pct": -0.07
+    "value": 57440,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "rsd": {
-    "value": 2605,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.19
+    "value": 2610,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "rub": {
     "value": 3495,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "rwf": {
-    "value": 194.16,
-    "date": 1798296844,
-    "change_val": -0.14,
-    "change_pct": -0.07
+    "value": 194.3,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sar": {
-    "value": 76590,
-    "date": 1798296844,
-    "change_val": -50,
-    "change_pct": -0.07
+    "value": 76640,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sbd": {
-    "value": 35020,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.06
+    "value": 35040,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "scr": {
-    "value": 19730,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.1
+    "value": 19750,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sdg": {
-    "value": 478.49,
-    "date": 1798296844,
-    "change_val": -0.33,
-    "change_pct": -0.07
+    "value": 478.82,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sek": {
-    "value": 27330,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.07
+    "value": 27350,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sgd": {
-    "value": 220970,
-    "date": 1798296844,
-    "change_val": -160,
-    "change_pct": -0.07
+    "value": 221130,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "shp": {
-    "value": 367020,
-    "date": 1798296844,
-    "change_val": -250,
-    "change_pct": -0.07
+    "value": 367270,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sle": {
-    "value": 12210,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.08
+    "value": 12220,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "sll": {
     "value": 13.63,
@@ -805,15 +805,15 @@
   },
   "sos": {
     "value": 505,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "srd": {
-    "value": 7690,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.13
+    "value": 7700,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "std": {
     "value": 13.81,
@@ -822,190 +822,190 @@
     "change_pct": 0
   },
   "stn": {
-    "value": 12530,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.08
+    "value": 12540,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "svc": {
-    "value": 32870,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.09
+    "value": 32900,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "syp": {
     "value": 2355,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "szl": {
-    "value": 16170,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.06
+    "value": 16180,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "thb": {
     "value": 8450,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "tjs": {
-    "value": 31040,
-    "date": 1798296844,
-    "change_val": -20,
-    "change_pct": -0.06
+    "value": 31060,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "tmt": {
-    "value": 82060,
-    "date": 1798296844,
-    "change_val": -50,
-    "change_pct": -0.06
+    "value": 82110,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "tnd": {
-    "value": 92310,
-    "date": 1798296844,
-    "change_val": -60,
-    "change_pct": -0.06
+    "value": 92370,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "top": {
-    "value": 116530,
-    "date": 1798296844,
-    "change_val": -90,
-    "change_pct": -0.08
+    "value": 116620,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "try": {
     "value": 5570,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "ttd": {
-    "value": 42460,
-    "date": 1798296844,
-    "change_val": -30,
-    "change_pct": -0.07
+    "value": 42490,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "twd": {
     "value": 8690,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "tzs": {
-    "value": 102.6,
-    "date": 1798296844,
-    "change_val": -0.07,
-    "change_pct": -0.07
+    "value": 102.67,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "uah": {
     "value": 6390,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "ugx": {
-    "value": 66.3,
-    "date": 1798296844,
-    "change_val": -0.05,
-    "change_pct": -0.08
+    "value": 66.35,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "uyu": {
-    "value": 6940,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.14
+    "value": 6950,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "uzs": {
-    "value": 23.79,
-    "date": 1798296844,
-    "change_val": -0.01,
-    "change_pct": -0.04
+    "value": 23.8,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "ves": {
-    "value": 303.28,
-    "date": 1798296844,
-    "change_val": -0.21,
-    "change_pct": -0.07
+    "value": 303.49,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "vnd": {
     "value": 11.04,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "vuv": {
     "value": 2345,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "wst": {
-    "value": 101360,
-    "date": 1798296844,
-    "change_val": -70,
-    "change_pct": -0.07
+    "value": 101430,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xaf": {
-    "value": 468.1,
-    "date": 1798296844,
-    "change_val": -0.32,
-    "change_pct": -0.07
+    "value": 468.42,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xag": {
-    "value": 12025290,
-    "date": 1798296844,
-    "change_val": -8370,
-    "change_pct": -0.07
+    "value": 12033660,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xau": {
-    "value": 1039036210,
-    "date": 1798296844,
-    "change_val": -723570,
-    "change_pct": -0.07
+    "value": 1039759780,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xcd": {
-    "value": 105400,
-    "date": 1798296844,
-    "change_val": -80,
-    "change_pct": -0.08
+    "value": 105480,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xcg": {
-    "value": 159360,
-    "date": 1798296844,
-    "change_val": -110,
-    "change_pct": -0.07
+    "value": 159470,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xdr": {
-    "value": 381460,
-    "date": 1798296844,
-    "change_val": -260,
-    "change_pct": -0.07
+    "value": 381720,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xof": {
-    "value": 468.1,
-    "date": 1798296844,
-    "change_val": -0.32,
-    "change_pct": -0.07
+    "value": 468.42,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "xpf": {
-    "value": 2570,
-    "date": 1798296844,
-    "change_val": -5,
-    "change_pct": -0.19
+    "value": 2575,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "yer": {
     "value": 1215,
-    "date": 1798296844,
+    "date": 1798300149,
     "change_val": 0,
     "change_pct": 0
   },
   "zar": {
-    "value": 16190,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.06
+    "value": 16200,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "zmk": {
     "value": 31.75,
@@ -1014,10 +1014,10 @@
     "change_pct": 0
   },
   "zmw": {
-    "value": 12670,
-    "date": 1798296844,
-    "change_val": -10,
-    "change_pct": -0.08
+    "value": 12680,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "zwl": {
     "value": 890,
@@ -1027,15 +1027,15 @@
   },
   "aed": {
     "value": 79000,
-    "date": 1798296608,
-    "change_val": 0,
-    "change_pct": 0
+    "date": 1798300207,
+    "change_val": 50,
+    "change_pct": 0.06
   },
   "ssp": {
-    "value": 47.43,
-    "date": 1798296844,
-    "change_val": -0.03,
-    "change_pct": -0.06
+    "value": 47.46,
+    "date": 1798300149,
+    "change_val": 0,
+    "change_pct": 0
   },
   "mxv": {
     "value": 129260,
